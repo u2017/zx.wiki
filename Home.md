@@ -105,5 +105,5 @@
 网聚全球焦点，精粹资源入门。有感于中共实行网络过滤与封锁，民众迫切需要了解现实的真相，一些志愿者怀着对中国社会和中华民族的责任感与使命感，创办了一家分享全球精粹资源、拥有优秀网络技术的网站。网门包含新闻、评论、影视、音乐、绘画、书籍、网站、软件等内容，揭开网络时代的新视角，引领网络时代的新风尚。
 
 <h4>👇 👇点击图片进入《网门》👇 👇</h4>
-<p><h4><a href="https://s3.ap-northeast-2.amazonaws.com/ogates/oGate.htm?ogLike&from=oGate"><img src="https://cloud.githubusercontent.com/assets/21152633/25344374/7cc5df82-2944-11e7-8993-420357379a52.jpg"></p></a></ul></p>
+<p><h4><a href="https://github.com/ogate/ogate"><img src="https://cloud.githubusercontent.com/assets/21152633/25344374/7cc5df82-2944-11e7-8993-420357379a52.jpg"></p></a></ul></p>
 
