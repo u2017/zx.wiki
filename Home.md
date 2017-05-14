@@ -81,7 +81,8 @@
 <h3>✪神传中华文明✪</h3>
 
 
-![default](https://cloud.githubusercontent.com/assets/21152633/25906029/2ff57674-35d6-11e7-900e-8ce0c3d90558.PNG)
+![bg_banner_h1](https://cloud.githubusercontent.com/assets/21152633/26035215/6cfdbd6c-38b8-11e7-92ed-b0783b65b444.jpg)
+
 
 <h4>● <a href="https://github.com/u2017/u2017/issues/41">出善念与行善举的福报 </a></h4>
 <h4>● <a href="https://github.com/u2017/u2017/issues/42">仁心救民 善有善报 </a></h4>
