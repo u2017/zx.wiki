@@ -68,7 +68,7 @@
 
 <h3>✪百年共产党✪</h3>
 
-![default](https://cloud.githubusercontent.com/assets/21152633/25562402/d9ae24c8-2d74-11e7-9dee-0e3f170458b8.PNG)
+![default](https://cloud.githubusercontent.com/assets/21152633/26035265/4514a814-38b9-11e7-9a5c-35fcd251b49d.PNG)
 <h4>● <a href="https://github.com/u2017/wiki/wiki/%E4%B8%A4%E5%B1%8A%E6%94%BF%E6%B2%BB%E5%B1%80%E5%B8%B8%E5%A7%94%E4%BA%B2%E4%BA%BA%E9%81%AD%E8%BF%AB%E5%AE%B3%E5%86%85%E5%B9%95">两届政治局常委亲人遭迫害内幕 </a>
 ● <a href="https://github.com/u2017/wiki/wiki/%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E4%B8%8D%E6%98%AF%E5%87%BA%E8%B7%AF%E8%80%8C%E6%98%AF%E7%BB%9D%E8%B7%AF">共产主义不是出路而是绝路 </a>● <a href="https://github.com/u2017/wiki/wiki/%E5%8E%86%E5%B0%BD%E6%96%87%E9%9D%A9%E5%8A%AB%E9%9A%BE%E7%9A%84%E2%80%9C%E4%B8%83%E4%BB%99%E5%A5%B3%E2%80%9D">
 历尽文革劫难的“七仙女” </a></h4>
