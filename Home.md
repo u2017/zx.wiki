@@ -83,12 +83,12 @@
 
 ![bg_banner_h1](https://cloud.githubusercontent.com/assets/21152633/26035396/c53a0f6a-38ba-11e7-945e-418baa5bf587.jpg)
 
-
-<h4>● <a href="https://github.com/u2017/u2017/issues/41">出善念与行善举的福报 </a></h4>
-<h4>● <a href="https://github.com/u2017/u2017/issues/42">仁心救民 善有善报 </a></h4>
-<h4>● <a href="https://github.com/u2017/u2017/issues/43">康熙皇帝德政二三事 </a></h4>
-<h4>● <a href="https://github.com/u2017/u2017/issues/44">厚道待人　才能长久  </a></h4>
-<h4>● <a href="https://github.com/u2017/u2017/issues/45">善者无殃　德厚家昌</a></h4>
+<h4>● <a href="https://github.com/u2017/story/wiki/%E5%96%84%E8%80%85%E6%97%A0%E6%AE%83%E3%80%80%E5%BE%B7%E5%8E%9A%E5%AE%B6%E6%98%8C">善者无殃，德厚家昌     </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;● <a href="https://github.com/u2017/story/wiki/%E5%8E%9A%E9%81%93%E5%BE%85%E4%BA%BA%E3%80%80%E6%89%8D%E8%83%BD%E9%95%BF%E4%B9%85">厚道待人，才能长久</a></h4>
+<h4>● <a href="https://github.com/u2017/story/wiki/%E5%87%BA%E5%96%84%E5%BF%B5%E4%B8%8E%E8%A1%8C%E5%96%84%E4%B8%BE%E7%9A%84%E7%A6%8F%E6%8A%A5">出善念与行善举的福报&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>● <a href="https://github.com/u2017/story/wiki/%E4%B9%90%E8%80%8C%E4%B8%8D%E6%B7%AB%EF%BC%8C%E5%93%80%E8%80%8C%E4%B8%8D%E4%BC%A4">乐而不淫，哀而不伤</a></h4>
+<h4>● <a href="https://github.com/u2017/story/wiki/%E5%9B%A0%E6%9E%9C%E4%B9%8B%E6%8A%A5%E5%BD%B1%E9%9A%8F%E5%BD%A2%E3%80%80%E8%8E%AB%E8%BF%9D%E5%A4%A9%E7%90%86%E8%8E%AB%E6%AC%BA%E5%BF%83">因果之报影随形，莫违天理莫欺心&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>● <a href="https://github.com/u2017/story/wiki/%E5%A6%92%E5%AB%89%E4%B9%8B%E5%BF%83%E3%80%80%E5%AE%B3%E4%BA%BA%E5%AE%B3%E5%B7%B1">妒嫉之心　害人害己心</a></h4>
+<h4></a>● <a href="https://github.com/u2017/story/wiki/%E5%80%9F%E5%8F%A4%E9%89%B4%E4%BB%8A%EF%BC%9A%E8%AA%93%E4%B8%8D%E5%8F%AF%E4%BB%A5%E4%B9%B1%E5%8F%91">借古鉴今：誓不可以乱发</a></h4>
+<h4></a>● <a href="https://github.com/u2017/story/wiki/%E4%BB%81%E5%BF%83%E6%95%91%E6%B0%91-%E5%96%84%E6%9C%89%E5%96%84%E6%8A%A5">仁心救民，善有善报&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></a>● <a href="https://github.com/u2017/story/wiki/%E5%A4%AA%E6%9E%81%E7%A5%96%E5%B8%88%E5%BC%A0%E4%B8%89%E4%B8%B0">太极祖师张三丰&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>● <a href="https://github.com/u2017/story/wiki/%E5%BA%B7%E7%86%99%E7%9A%87%E5%B8%9D%E5%BE%B7%E6%94%BF%E4%BA%8C%E4%B8%89%E4%BA%8B">康熙皇帝德政二三事</a></h4>
+<h4>● <a href="https://github.com/u2017/story/wiki/%E6%8A%A5%E6%81%A9%E7%9A%84%E5%90%91%E9%9B%84%E4%B8%8E%E5%AE%BD%E5%AE%B9%E7%9A%84%E6%99%8B%E6%96%87%E5%B8%9D">报恩的向雄与宽容的晋文帝&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>● <a href="https://github.com/u2017/story/wiki/%E7%88%B1%E6%8A%A4%E7%99%BE%E5%A7%93%E7%9A%84%E5%A5%BD%E5%AE%98">爱护百姓的好官&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>● <a href="https://github.com/u2017/story/wiki/%E5%B0%8F%E4%BA%8B%E4%B8%8A%E4%B8%8D%E8%B4%AA%E5%A9%AA%E3%80%80%E5%BD%93%E5%AE%98%E5%BF%85%E5%AE%9A%E6%B8%85%E5%BB%89">小事上不贪婪，当官必定清廉</a></h4>
 
 
 <hr>
