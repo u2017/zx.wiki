@@ -34,7 +34,7 @@
 
 <p><h3>✪热点新闻速览✪</h3></p>
 <h4>
- ● <a name="user-content--1"><a href="https://github.com/u2017/u2017/wiki/%E5%B9%BF%E8%A5%BF%E5%BC%BA%E6%8B%86%E7%88%86%E8%AD%A6%E6%B0%91%E5%86%B2%E7%AA%81-%E5%AE%98%E5%91%98%E8%A2%AB%E6%9D%91%E6%B0%91%E5%8C%85%E5%9B%B4%E6%95%B0%E5%B0%8F%E6%97%B6">广西强拆爆警民冲突 官员被村民包围数小时</a>
+ ● <a name="user-content--1"><a href="https://github.com/u2017/u2017/wiki/%E5%B9%BF%E8%A5%BF%E5%BC%BA%E6%8B%86%E7%88%86%E8%AD%A6%E6%B0%91%E5%86%B2%E7%AA%81-%E5%AE%98%E5%91%98%E8%A2%AB%E6%9D%91%E6%B0%91%E5%8C%85%E5%9B%B4%E6%95%B0%E5%B0%8F%E6%97%B6">广东大学生发六四维园晚会照遭逼退学</a>
 </h4>
 
 <h4>
